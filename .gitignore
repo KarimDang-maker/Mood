@@ -1,0 +1,25 @@
+# Dépendances et fichiers générés
+node_modules/
+dist/
+*.tsbuildinfo
+*.log
+
+# Réglages locaux et secrets
+.env
+.env.*
+!.env.example
+
+# Sauvegardes et maquettes (gardées sur le PC)
+/_sauvegarde-*/
+/Design/
+
+# Images sources à la racine (le site utilise src/assets/)
+/*.png
+/*.jpg
+/*.jpeg
+
+# Système et éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
